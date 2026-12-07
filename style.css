@@ -173,8 +173,84 @@ footer {
     0% { transform: translate3d(0, 0, 0); }
     100% { transform: translate3d(-100%, 0, 0); }
 }
+/* CLIMATE EXCHANGE - RESPONSIVE UPDATE */
 
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a, button {
+  transition: 0.25s ease;
+}
+
+a:hover {
+  opacity: 0.85;
+}
+
+button {
+  cursor: pointer;
+}
+
+section {
+  padding-left: 6%;
+  padding-right: 6%;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-wrap: wrap;
+    padding: 16px 5% !important;
+    gap: 14px;
+  }
+
+  header nav {
+    width: 100%;
+  }
+
+  header nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 0;
+  }
+
+  header nav a {
+    font-size: 14px;
+  }
+
+  .hero {
+    padding: 45px 5% !important;
+  }
+
+  .container {
+    width: 90%;
+    margin: 20px auto;
+  }
+
+  .grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  input, textarea, select, button {
+    max-width: 100%;
+  }
+}
 /* Optional: Pause on hover so people can read a specific win */
 .ticker-wrap:hover .ticker {
     animation-play-state: paused;
 }
+
