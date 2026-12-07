@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Climate Casefiles | Climate Exchange</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#0a192f;color:#ccd6f6}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;border-bottom:1px solid #233554}
+.logo{color:#64ffda;font-weight:bold;font-size:20px}
+nav a{color:#ccd6f6;text-decoration:none;margin:8px}
+.container{max-width:1050px;margin:35px auto;padding:20px}
+h1,h2{color:#64ffda}
+.intro{color:#a8b2d1;line-height:1.7}
+.card{background:#112240;padding:24px;margin:18px 0;border-radius:10px}
+.tag{color:#64ffda;font-size:13px}
+.card p{line-height:1.6;color:#a8b2d1}
+input,select,textarea{width:100%;padding:13px;margin:9px 0 17px;background:#0a192f;border:1px solid #345;color:white;border-radius:5px}
+button{background:#64ffda;color:#0a192f;border:0;padding:13px 22px;border-radius:5px;font-weight:bold;cursor:pointer}
+footer{text-align:center;padding:25px;color:#8892b0}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">CLIMATE EXCHANGE</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="community.html">Community</a>
+<a href="journal.html">Journal</a>
+<a href="casefiles.html">Casefiles</a>
+</nav>
+</header>
+
+<div class="container">
+
+<h1>Climate Casefiles</h1>
+<p class="intro">
+Real environmental problems need real attention.
+Report local environmental concerns, share evidence
+and help communities understand what is happening
+around them.
+</p>
+
+<div class="card">
+<h2>Report an Environmental Issue</h2>
+<p>Have you noticed pollution or environmental damage in your area? Share the details below.</p>
+
+<form onsubmit="event.preventDefault();alert('Thank you! This is a demonstration form. Your report has not been saved or submitted.');">
+<label>Type of issue</label>
+<select required>
+<option value="">Select an issue</option>
+<option>Air Pollution</option>
+<option>Water Pollution</option>
+<option>Illegal Waste Dumping</option>
+<option>Deforestation</option>
+<option>Flooding</option>
+<option>Other</option>
+</select>
+
+<label>Location</label>
+<input type="text" placeholder="City, area or location" required>
+
+<label>Date of observation</label>
+<input type="date" required>
+
+<label>Describe the issue</label>
+<textarea rows="5" placeholder="Explain what you observed..." required></textarea>
+
+<label>Evidence link (optional)</label>
+<input type="url" placeholder="Link to publicly accessible photos or evidence">
+
+<button type="submit">Submit Report</button>
+</form>
+</div>
+
+<h2>Community Casefiles</h2>
+
+<div class="card">
+<span class="tag">AIR POLLUTION · SAMPLE</span>
+<h3>Concern about local air quality</h3>
+<p>Community members can document observations about air quality and share supporting information.</p>
+<p>Status: Sample case — not verified</p>
+</div>
+
+<div class="card">
+<span class="tag">WATER POLLUTION · SAMPLE</span>
+<h3>Concerns about water contamination</h3>
+<p>Residents can report unusual water colour, odour or suspected contamination for further investigation.</p>
+<p>Status: Sample case — not verified</p>
+</div>
+
+<p class="intro">
+Important: Reports are not automatically verified.
+Do not publish private information, personal details
+or unverified allegations as established facts.
+</p>
+
+</div>
+
+<footer>
+Climate Exchange | Document. Understand. Act.
+</footer>
+
+</body>
+</html>
