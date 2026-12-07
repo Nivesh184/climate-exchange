@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Collaboration Network | Climate Exchange</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#0a192f;color:#ccd6f6}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;border-bottom:1px solid #233554}
+.logo{color:#64ffda;font-weight:bold;font-size:20px}
+nav a{color:#ccd6f6;text-decoration:none;margin:8px}
+.container{max-width:1050px;margin:35px auto;padding:20px}
+h1,h2{color:#64ffda}
+.intro{color:#a8b2d1;line-height:1.7}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:#112240;padding:24px;border-radius:10px;margin:18px 0}
+.card h3{color:#ccd6f6}
+.card p{color:#a8b2d1;line-height:1.6}
+.tag{color:#64ffda;font-size:13px}
+button{background:#64ffda;color:#0a192f;border:0;padding:12px 20px;border-radius:5px;font-weight:bold;cursor:pointer}
+input,select,textarea{width:100%;padding:13px;margin:9px 0 17px;background:#0a192f;border:1px solid #345;color:white;border-radius:5px}
+footer{text-align:center;padding:25px;color:#8892b0}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">CLIMATE EXCHANGE</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="community.html">Community</a>
+<a href="journal.html">Journal</a>
+<a href="casefiles.html">Casefiles</a>
+<a href="challenges.html">Challenges</a>
+<a href="collaborate.html">Collaborate</a>
+</nav>
+</header>
+
+<div class="container">
+
+<h1>Climate Collaboration Network</h1>
+<p class="intro">
+Climate change requires collective intelligence and action.
+Connect with students, researchers, professionals and
+organisations working towards a sustainable future.
+</p>
+
+<h2>Explore Collaboration Areas</h2>
+
+<div class="grid">
+
+<div class="card">
+<span class="tag">RESEARCH</span>
+<h3>Research Partnerships</h3>
+<p>Connect with people interested in climate science, environmental research and sustainability studies.</p>
+<button onclick="alert('Research matching is coming soon!')">Explore</button>
+</div>
+
+<div class="card">
+<span class="tag">STUDENTS</span>
+<h3>Student Projects</h3>
+<p>Find teammates for college projects, climate competitions and environmental initiatives.</p>
+<button onclick="alert('Student networking is coming soon!')">Explore</button>
+</div>
+
+<div class="card">
+<span class="tag">PROFESSIONALS</span>
+<h3>Professional Network</h3>
+<p>Meet people working in climate finance, renewable energy, ESG and sustainability.</p>
+<button onclick="alert('Professional networking is coming soon!')">Explore</button>
+</div>
+
+<div class="card">
+<span class="tag">ORGANISATIONS</span>
+<h3>Institutional Partnerships</h3>
+<p>Help schools, universities, NGOs and organisations discover opportunities to work together.</p>
+<button onclick="alert('Organisation partnerships are coming soon!')">Explore</button>
+</div>
+
+</div>
+
+<div class="card">
+<h2>Share a Collaboration Opportunity</h2>
+<p>Tell the community what kind of project or collaboration you are looking for.</p>
+
+<form onsubmit="event.preventDefault();alert('This is a demonstration form. Your opportunity has not been submitted or saved.');">
+
+<label>Your name or organisation</label>
+<input type="text" placeholder="Enter your name" required>
+
+<label>Area of interest</label>
+<select required>
+<option value="">Select an area</option>
+<option>Climate Research</option>
+<option>Renewable Energy</option>
+<option>Climate Finance</option>
+<option>Environmental Policy</option>
+<option>Biodiversity</option>
+<option>ESG and Sustainability</option>
+<option>Other</option>
+</select>
+
+<label>What collaboration are you looking for?</label>
+<textarea rows="5" placeholder="Describe your project or idea..." required></textarea>
+
+<label>Contact email</label>
+<input type="email" placeholder="Enter your email" required>
+
+<button type="submit">Submit Opportunity</button>
+</form>
+</div>
+
+<p class="intro">
+Profiles, direct messaging and real project matching
+will be introduced in a future phase.
+</p>
+
+</div>
+
+<footer>
+Climate Exchange | Connect. Collaborate. Create Impact.
+</footer>
+
+</body>
+</html>
